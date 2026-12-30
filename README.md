@@ -1,6 +1,6 @@
 # Sleep timing and untreated dental caries in young adults: analysis code
 
-Code for "Association between weekday–weekend sleep timing differences and untreated dental caries in young adults" by Shaun Paul. Co-Author : Susan Paul
+Code for "Association between weekday to weekend sleep timing differences and untreated dental caries in young adults" by Shaun Paul. Co-Author : Susan Paul
 
 ## Files
 
